@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Devlab Hotels | Contact & Booking</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            luxury: {
+              black: '#111111',
+              gold: '#C8A96B',
+              cream: '#F8F4EE',
+              sand: '#E9DFCF',
+              stone: '#6B6B6B'
+            }
+          },
+          fontFamily: {
+            display: ['Georgia', 'serif'],
+            body: ['Inter', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="font-body">
+  <a href="https://wa.me/447913141316?text=Hello%20Devlab%20Hotels%2C%20I%20would%20like%20more%20details." target="_blank" class="wa-float bg-green-500 hover:scale-105 transition text-white px-5 py-4 rounded-full shadow-2xl font-semibold">WhatsApp Us</a>
+  
+  <div id="preloader" class="preloader">
+    <div class="text-center">
+      <div class="text-4xl md:text-5xl font-display tracking-[0.2em]">DEVLAB HOTELS</div>
+      <div class="mt-4 text-sm uppercase tracking-[0.35em] text-white/70">Luxury Hotel Experience</div>
+    </div>
+  </div>
+
+  
+
+<header id="navbar" class="fixed top-0 left-0 w-full z-50 transition-all duration-300">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+    <div class="flex items-center justify-between py-5 border-b border-white/10">
+      <a href="index.html" class="text-white font-display text-2xl tracking-[0.18em]">DEVLAB HOTELS</a>
+      <nav class="hidden md:flex items-center gap-8 text-sm text-white/90">
+        <a href="index.html" class="nav-link transition">Home</a>
+        <a href="about.html" class="nav-link transition">About</a>
+        <a href="rooms.html" class="nav-link transition">Rooms</a>
+        <a href="gallery.html" class="nav-link transition">Gallery</a>
+        <a href="dining.html" class="nav-link transition">Dining</a>
+        <a href="contact.html" class="nav-link transition">Contact</a>
+      </nav>
+      <div class="hidden md:block">
+        <a href="contact.html" class="inline-flex items-center px-5 py-3 rounded-full bg-luxury-gold text-black font-medium hover:scale-105 transition shadow-[0_10px_30px_rgba(200,169,107,0.22)]">Book Now</a>
+      </div>
+      <button id="menuBtn" class="md:hidden text-white" aria-label="Open menu">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+  </div>
+  <div id="mobileMenu" class="hidden md:hidden nav-blur border-t border-white/10">
+    <div class="px-6 py-5 flex flex-col gap-4 text-white">
+      <a href="index.html" class="mobile-link">Home</a>
+      <a href="about.html" class="mobile-link">About</a>
+      <a href="rooms.html" class="mobile-link">Rooms</a>
+      <a href="gallery.html" class="mobile-link">Gallery</a>
+      <a href="dining.html" class="mobile-link">Dining</a>
+      <a href="contact.html" class="mobile-link">Contact</a>
+      <a href="contact.html" class="mt-2 inline-flex justify-center px-5 py-3 rounded-full bg-luxury-gold text-black font-medium">Book Now</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero-contact min-h-[55vh] flex items-center pt-28">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 text-white">
+    <p class="uppercase tracking-[0.35em] text-sm text-luxury-gold">Booking & Contact</p>
+    <h1 class="section-title text-5xl md:text-7xl mt-4">Get In Touch With Devlab Hotels</h1>
+    <p class="mt-6 text-lg text-white/80 max-w-2xl">Use this page to send a reservation enquiry, ask about packages, or request custom corporate stays.</p>
+  </div>
+</section>
+<section class="py-24 bg-luxury-cream">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 grid lg:grid-cols-2 gap-10 items-start">
+    <div class="reveal">
+      <p class="uppercase tracking-[0.35em] text-sm text-luxury-gold">Contact Details</p>
+      <h2 class="section-title text-4xl md:text-5xl mt-4">Plan Your Next Stay With Us</h2>
+      <div class="gold-line"></div>
+      <p class="mt-6 text-lg text-luxury-stone leading-8">Get in touch for reservations, events, dining bookings, or private experiences.</p>
+      <div class="mt-10 space-y-4 text-luxury-stone">
+        <p><strong class="text-black">Address:</strong> 25 Ocean View Avenue, Luxury Bay</p>
+        <p><strong class="text-black">Phone:</strong> +44 79 1314 1316</p>
+        <p><strong class="text-black">Email:</strong> reservations@devlabhotels.com</p>
+        <p><strong class="text-black">Hours:</strong> 24/7 Reservation Support</p>
+      </div>
+    </div>
+    <div class="reveal bg-white rounded-[2rem] p-8 md:p-10 shadow-[0_20px_50px_rgba(0,0,0,0.12)]">
+      <h3 class="text-2xl font-display">Reservation Enquiry</h3>
+      <form id="contactForm" class="mt-8 grid gap-5">
+        <input name="name" type="text" placeholder="Full Name" class="rounded-xl border border-black/10 px-4 py-4 outline-none focus:border-luxury-gold" />
+        <input name="email" type="email" placeholder="Email Address" class="rounded-xl border border-black/10 px-4 py-4 outline-none focus:border-luxury-gold" />
+        <input name="phone" type="tel" placeholder="Phone Number" class="rounded-xl border border-black/10 px-4 py-4 outline-none focus:border-luxury-gold" />
+        <select name="room" class="rounded-xl border border-black/10 px-4 py-4 outline-none focus:border-luxury-gold">
+          <option value="">Select Room Type</option>
+          <option>Deluxe Room</option>
+          <option>Executive Suite</option>
+          <option>Presidential Suite</option>
+        </select>
+        <textarea name="message" rows="5" placeholder="Your Message" class="rounded-xl border border-black/10 px-4 py-4 outline-none focus:border-luxury-gold"></textarea>
+        <button type="submit" class="px-6 py-4 rounded-xl bg-black text-white hover:bg-luxury-gold hover:text-black transition">Submit Enquiry</button>
+        <p id="contactMessage" class="text-sm text-luxury-stone"></p>
+      </form>
+    </div>
+  </div>
+</section>
+<section class="pb-24 bg-luxury-cream">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+    <div class="rounded-[2rem] overflow-hidden shadow-[0_20px_50px_rgba(0,0,0,0.12)] bg-white reveal">
+      <div class="h-[420px] bg-[url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1600&q=80')] bg-cover bg-center relative">
+        <div class="absolute inset-0 bg-black/35 flex items-center justify-center">
+          <span class="px-6 py-3 rounded-full bg-white text-black font-medium">Map / Location Placeholder</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="bg-luxury-black text-white py-14">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 grid md:grid-cols-2 lg:grid-cols-4 gap-10">
+    <div>
+      <div class="font-display text-2xl tracking-[0.18em]">DEVLAB HOTELS</div>
+      <p class="mt-4 text-white/70 leading-7">A premium hotel demo website crafted to impress clients with a modern luxury brand feel.</p>
+    </div>
+    <div>
+      <h4 class="font-semibold text-luxury-gold">Quick Links</h4>
+      <div class="mt-4 space-y-3 text-white/70">
+        <a class="footer-link block" href="index.html">Home</a>
+        <a class="footer-link block" href="about.html">About</a>
+        <a class="footer-link block" href="rooms.html">Rooms</a>
+        <a class="footer-link block" href="gallery.html">Gallery</a>
+        <a class="footer-link block" href="dining.html">Dining</a>
+        <a class="footer-link block" href="contact.html">Contact</a>
+      </div>
+    </div>
+    <div>
+      <h4 class="font-semibold text-luxury-gold">Contact</h4>
+      <div class="mt-4 space-y-3 text-white/70">
+        <p>+44 79 1314 1316</p>
+        <p>reservations@devlabhotels.com</p>
+        <p>25 Ocean View Avenue</p>
+      </div>
+    </div>
+    <div>
+      <h4 class="font-semibold text-luxury-gold">Newsletter</h4>
+      <div class="mt-4 flex rounded-full overflow-hidden border border-white/10">
+        <input type="email" placeholder="Your email" class="w-full px-4 py-3 bg-white/10 text-white outline-none" />
+        <button class="px-5 bg-luxury-gold text-black font-medium">Join</button>
+      </div>
+    </div>
+  </div>
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 mt-10 pt-6 border-t border-white/10 text-white/50 text-sm">© 2026 Devlab Hotels. All rights reserved.</div>
+</footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>

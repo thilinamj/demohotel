@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Devlab Hotels | Luxury Stay Experience</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            luxury: {
+              black: '#111111',
+              gold: '#C8A96B',
+              cream: '#F8F4EE',
+              sand: '#E9DFCF',
+              stone: '#6B6B6B'
+            }
+          },
+          fontFamily: {
+            display: ['Georgia', 'serif'],
+            body: ['Inter', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="font-body">
+  <a href="https://wa.me/447913141316?text=Hello%20Devlab%20Hotels%2C%20I%20would%20like%20more%20details." target="_blank" class="wa-float bg-green-500 hover:scale-105 transition text-white px-5 py-4 rounded-full shadow-2xl font-semibold">WhatsApp Us</a>
+  
+  <div id="preloader" class="preloader">
+    <div class="text-center">
+      <div class="text-4xl md:text-5xl font-display tracking-[0.2em]">DEVLAB HOTELS</div>
+      <div class="mt-4 text-sm uppercase tracking-[0.35em] text-white/70">Luxury Hotel Experience</div>
+    </div>
+  </div>
+
+  
+
+<header id="navbar" class="fixed top-0 left-0 w-full z-50 transition-all duration-300">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+    <div class="flex items-center justify-between py-5 border-b border-white/10">
+      <a href="index.html" class="text-white font-display text-2xl tracking-[0.18em]">DEVLAB HOTELS</a>
+      <nav class="hidden md:flex items-center gap-8 text-sm text-white/90">
+        <a href="index.html" class="nav-link transition">Home</a>
+        <a href="about.html" class="nav-link transition">About</a>
+        <a href="rooms.html" class="nav-link transition">Rooms</a>
+        <a href="gallery.html" class="nav-link transition">Gallery</a>
+        <a href="dining.html" class="nav-link transition">Dining</a>
+        <a href="contact.html" class="nav-link transition">Contact</a>
+      </nav>
+      <div class="hidden md:block">
+        <a href="contact.html" class="inline-flex items-center px-5 py-3 rounded-full bg-luxury-gold text-black font-medium hover:scale-105 transition shadow-[0_10px_30px_rgba(200,169,107,0.22)]">Book Now</a>
+      </div>
+      <button id="menuBtn" class="md:hidden text-white" aria-label="Open menu">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+  </div>
+  <div id="mobileMenu" class="hidden md:hidden nav-blur border-t border-white/10">
+    <div class="px-6 py-5 flex flex-col gap-4 text-white">
+      <a href="index.html" class="mobile-link">Home</a>
+      <a href="about.html" class="mobile-link">About</a>
+      <a href="rooms.html" class="mobile-link">Rooms</a>
+      <a href="gallery.html" class="mobile-link">Gallery</a>
+      <a href="dining.html" class="mobile-link">Dining</a>
+      <a href="contact.html" class="mobile-link">Contact</a>
+      <a href="contact.html" class="mt-2 inline-flex justify-center px-5 py-3 rounded-full bg-luxury-gold text-black font-medium">Book Now</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero-home min-h-screen flex items-center pt-28">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 w-full">
+    <div class="grid lg:grid-cols-2 gap-12 items-center">
+      <div class="text-white reveal">
+        <p class="uppercase tracking-[0.35em] text-sm text-luxury-gold">5-Star Boutique Escape</p>
+        <h1 class="section-title text-5xl md:text-7xl leading-tight mt-5">Experience Luxury Redefined</h1>
+        <div class="gold-line"></div>
+        <p class="text-lg md:text-xl text-white/80 max-w-2xl leading-relaxed">Discover timeless elegance, curated comfort, and world-class hospitality in a premium hotel crafted for unforgettable stays.</p>
+        <div class="mt-8 flex flex-wrap gap-4">
+          <a href="contact.html" class="px-7 py-4 rounded-full bg-luxury-gold text-black font-semibold hover:scale-105 transition shadow-[0_10px_30px_rgba(200,169,107,0.22)]">Book Your Stay</a>
+          <a href="rooms.html" class="px-7 py-4 rounded-full border border-white/30 text-white hover:bg-white hover:text-black transition">Explore Rooms</a>
+        </div>
+      </div>
+      <div class="reveal lg:justify-self-end">
+        <div class="glass rounded-[2rem] p-6 md:p-8 max-w-xl shadow-[0_20px_50px_rgba(0,0,0,0.12)]">
+          <div class="flex items-center justify-between mb-6">
+            <div>
+              <p class="text-luxury-gold uppercase tracking-[0.25em] text-xs">Reservation</p>
+              <h2 class="text-white text-2xl font-display mt-2">Book Your Escape</h2>
+            </div>
+            <div class="w-14 h-14 rounded-full bg-white/10 border border-white/20 flex items-center justify-center text-luxury-gold text-xl">✦</div>
+          </div>
+          <form id="bookingForm" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div>
+              <label class="text-white/80 text-sm">Check In</label>
+              <input name="checkin" type="date" class="mt-2 w-full rounded-xl bg-white/10 border border-white/15 text-white px-4 py-3 outline-none" />
+            </div>
+            <div>
+              <label class="text-white/80 text-sm">Check Out</label>
+              <input name="checkout" type="date" class="mt-2 w-full rounded-xl bg-white/10 border border-white/15 text-white px-4 py-3 outline-none" />
+            </div>
+            <div>
+              <label class="text-white/80 text-sm">Guests</label>
+              <select name="guests" class="mt-2 w-full rounded-xl bg-white/10 border border-white/15 text-white px-4 py-3 outline-none">
+                <option value="">Select Guests</option>
+                <option>2 Guests</option>
+                <option>3 Guests</option>
+                <option>4 Guests</option>
+                <option>Family</option>
+              </select>
+            </div>
+            <div>
+              <label class="text-white/80 text-sm">Room Type</label>
+              <select name="room" class="mt-2 w-full rounded-xl bg-white/10 border border-white/15 text-white px-4 py-3 outline-none">
+                <option value="">Select Room</option>
+                <option>Deluxe Room</option>
+                <option>Executive Suite</option>
+                <option>Ocean Villa</option>
+                <option>Presidential Suite</option>
+              </select>
+            </div>
+            <button type="submit" class="md:col-span-2 mt-2 px-6 py-4 rounded-xl bg-luxury-gold text-black font-semibold hover:opacity-90 transition">Check Availability</button>
+            <p id="bookingMessage" class="md:col-span-2 mt-1 text-sm text-white/80"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="py-24 bg-luxury-cream">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 grid lg:grid-cols-2 gap-12 items-center">
+    <div class="reveal">
+      <img src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=1200&q=80" alt="Hotel Lobby" class="w-full h-[520px] object-cover rounded-[2rem] shadow-[0_20px_50px_rgba(0,0,0,0.12)]" />
+    </div>
+    <div class="reveal">
+      <p class="uppercase tracking-[0.3em] text-sm text-luxury-gold">About Devlab Hotels</p>
+      <h2 class="section-title text-4xl md:text-5xl mt-4">Where Elegance Meets Exceptional Comfort</h2>
+      <div class="gold-line"></div>
+      <p class="text-luxury-stone leading-8 text-lg">Devlab Hotels is designed for guests who appreciate refined interiors, personalized service, and memorable experiences. From panoramic suites to curated dining and serene wellness spaces, every detail is crafted to deliver a premium stay.</p>
+      <div class="grid grid-cols-2 gap-6 mt-8">
+        <div class="metric p-6">
+          <div class="text-3xl font-display text-luxury-gold">120+</div>
+          <p class="mt-2 text-luxury-stone">Luxury rooms & suites</p>
+        </div>
+        <div class="metric p-6">
+          <div class="text-3xl font-display text-luxury-gold">24/7</div>
+          <p class="mt-2 text-luxury-stone">Personalized concierge service</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="py-24 bg-white">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+    <div class="text-center max-w-3xl mx-auto reveal">
+      <p class="uppercase tracking-[0.3em] text-sm text-luxury-gold">Featured Rooms</p>
+      <h2 class="section-title text-4xl md:text-5xl mt-4">Luxury Spaces Designed For Rest</h2>
+    </div>
+    <div class="grid md:grid-cols-2 xl:grid-cols-3 gap-8 mt-14">
+      <article class="lift reveal bg-white rounded-[2rem] overflow-hidden shadow-[0_20px_50px_rgba(0,0,0,0.12)] border border-black/5">
+        <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=80" class="w-full h-72 object-cover" alt="Deluxe Room">
+        <div class="p-7">
+          <div class="flex items-center justify-between">
+            <h3 class="text-2xl font-display">Deluxe Room</h3>
+            <span class="text-luxury-gold font-semibold">$220 / night</span>
+          </div>
+          <p class="mt-4 text-luxury-stone leading-7">A refined room with a king bed, city views, elegant finishes, and a spa-inspired bathroom.</p>
+        </div>
+      </article>
+      <article class="lift reveal bg-white rounded-[2rem] overflow-hidden shadow-[0_20px_50px_rgba(0,0,0,0.12)] border border-black/5">
+        <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1000&q=80" class="w-full h-72 object-cover" alt="Executive Suite">
+        <div class="p-7">
+          <div class="flex items-center justify-between">
+            <h3 class="text-2xl font-display">Executive Suite</h3>
+            <span class="text-luxury-gold font-semibold">$340 / night</span>
+          </div>
+          <p class="mt-4 text-luxury-stone leading-7">Spacious suite with living area, premium work desk, marble bathroom, and bespoke amenities.</p>
+        </div>
+      </article>
+      <article class="lift reveal bg-white rounded-[2rem] overflow-hidden shadow-[0_20px_50px_rgba(0,0,0,0.12)] border border-black/5">
+        <img src="https://images.unsplash.com/photo-1512918728675-ed5a9ecdebfd?auto=format&fit=crop&w=1000&q=80" class="w-full h-72 object-cover" alt="Presidential Suite">
+        <div class="p-7">
+          <div class="flex items-center justify-between">
+            <h3 class="text-2xl font-display">Presidential Suite</h3>
+            <span class="text-luxury-gold font-semibold">$620 / night</span>
+          </div>
+          <p class="mt-4 text-luxury-stone leading-7">An ultra-premium suite featuring panoramic views, private lounge, and signature luxury styling.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="py-24 bg-luxury-cream">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+    <div class="text-center max-w-3xl mx-auto reveal">
+      <p class="uppercase tracking-[0.3em] text-sm text-luxury-gold">Amenities</p>
+      <h2 class="section-title text-4xl md:text-5xl mt-4">Everything You Need For A Perfect Stay</h2>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6 gap-6 mt-14">
+      <div class="lift reveal bg-white rounded-[1.5rem] p-6 shadow-[0_20px_50px_rgba(0,0,0,0.12)] text-center"><div class="text-3xl">🏊</div><h3 class="mt-4 font-semibold">Infinity Pool</h3></div>
+      <div class="lift reveal bg-white rounded-[1.5rem] p-6 shadow-[0_20px_50px_rgba(0,0,0,0.12)] text-center"><div class="text-3xl">💆</div><h3 class="mt-4 font-semibold">Luxury Spa</h3></div>
+      <div class="lift reveal bg-white rounded-[1.5rem] p-6 shadow-[0_20px_50px_rgba(0,0,0,0.12)] text-center"><div class="text-3xl">🍽️</div><h3 class="mt-4 font-semibold">Fine Dining</h3></div>
+      <div class="lift reveal bg-white rounded-[1.5rem] p-6 shadow-[0_20px_50px_rgba(0,0,0,0.12)] text-center"><div class="text-3xl">🏖️</div><h3 class="mt-4 font-semibold">Private Beach</h3></div>
+      <div class="lift reveal bg-white rounded-[1.5rem] p-6 shadow-[0_20px_50px_rgba(0,0,0,0.12)] text-center"><div class="text-3xl">🛜</div><h3 class="mt-4 font-semibold">Fast WiFi</h3></div>
+      <div class="lift reveal bg-white rounded-[1.5rem] p-6 shadow-[0_20px_50px_rgba(0,0,0,0.12)] text-center"><div class="text-3xl">🚗</div><h3 class="mt-4 font-semibold">Airport Transfer</h3></div>
+    </div>
+  </div>
+</section>
+
+<section class="py-24 bg-white">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 grid lg:grid-cols-2 gap-12 items-center">
+    <div class="reveal">
+      <p class="uppercase tracking-[0.3em] text-sm text-luxury-gold">Signature Dining</p>
+      <h2 class="section-title text-4xl md:text-5xl mt-4">A Culinary Journey Crafted With Elegance</h2>
+      <div class="gold-line"></div>
+      <p class="text-luxury-stone text-lg leading-8">Indulge in chef-curated menus, intimate ambiance, and a dining experience inspired by global flavors and local sophistication.</p>
+      <a href="dining.html" class="inline-flex mt-8 px-6 py-4 rounded-full bg-black text-white hover:bg-luxury-gold hover:text-black transition">Explore Dining</a>
+    </div>
+    <div class="reveal">
+      <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1200&q=80" alt="Hotel Dining" class="w-full h-[520px] object-cover rounded-[2rem] shadow-[0_20px_50px_rgba(0,0,0,0.12)]" />
+    </div>
+  </div>
+</section>
+
+<section class="py-24 bg-luxury-cream">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+    <div class="text-center max-w-3xl mx-auto reveal">
+      <p class="uppercase tracking-[0.3em] text-sm text-luxury-gold">Gallery</p>
+      <h2 class="section-title text-4xl md:text-5xl mt-4">A Glimpse Into The Experience</h2>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-14">
+      <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=1200&q=80" class="gallery-item lift reveal cursor-pointer rounded-[1.5rem] h-72 w-full object-cover shadow-[0_20px_50px_rgba(0,0,0,0.12)]" alt="Gallery 1">
+      <img src="https://images.unsplash.com/photo-1445019980597-93fa8acb246c?auto=format&fit=crop&w=1200&q=80" class="gallery-item lift reveal cursor-pointer rounded-[1.5rem] h-72 w-full object-cover shadow-[0_20px_50px_rgba(0,0,0,0.12)]" alt="Gallery 2">
+      <img src="https://images.unsplash.com/photo-1455587734955-081b22074882?auto=format&fit=crop&w=1200&q=80" class="gallery-item lift reveal cursor-pointer rounded-[1.5rem] h-72 w-full object-cover shadow-[0_20px_50px_rgba(0,0,0,0.12)]" alt="Gallery 3">
+      <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80" class="gallery-item lift reveal cursor-pointer rounded-[1.5rem] h-72 w-full object-cover shadow-[0_20px_50px_rgba(0,0,0,0.12)]" alt="Gallery 4">
+    </div>
+  </div>
+</section>
+
+<section class="py-24 bg-white overflow-hidden">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+    <div class="text-center max-w-3xl mx-auto reveal">
+      <p class="uppercase tracking-[0.3em] text-sm text-luxury-gold">Guest Reviews</p>
+      <h2 class="section-title text-4xl md:text-5xl mt-4">What Our Guests Say</h2>
+    </div>
+    <div class="relative mt-14 reveal">
+      <div class="overflow-hidden">
+        <div id="testimonialTrack" class="flex transition-transform duration-500 ease-in-out">
+          <div class="min-w-full px-2">
+            <div class="bg-luxury-cream rounded-[2rem] p-8 md:p-10 shadow-[0_20px_50px_rgba(0,0,0,0.12)] max-w-4xl mx-auto text-center">
+              <p class="text-2xl md:text-3xl font-display leading-relaxed">“An exceptional hotel experience from arrival to departure. Elegant interiors, attentive staff, and beautiful rooms.”</p>
+              <div class="mt-6 text-luxury-gold text-xl">★★★★★</div>
+              <p class="mt-4 font-semibold">Sophia Bennett</p>
+              <p class="text-luxury-stone">London, UK</p>
+            </div>
+          </div>
+          <div class="min-w-full px-2">
+            <div class="bg-luxury-cream rounded-[2rem] p-8 md:p-10 shadow-[0_20px_50px_rgba(0,0,0,0.12)] max-w-4xl mx-auto text-center">
+              <p class="text-2xl md:text-3xl font-display leading-relaxed">“The suite, the spa, and the dining were all outstanding. Perfect for a premium client presentation or real booking concept.”</p>
+              <div class="mt-6 text-luxury-gold text-xl">★★★★★</div>
+              <p class="mt-4 font-semibold">Michael Carter</p>
+              <p class="text-luxury-stone">Dubai, UAE</p>
+            </div>
+          </div>
+          <div class="min-w-full px-2">
+            <div class="bg-luxury-cream rounded-[2rem] p-8 md:p-10 shadow-[0_20px_50px_rgba(0,0,0,0.12)] max-w-4xl mx-auto text-center">
+              <p class="text-2xl md:text-3xl font-display leading-relaxed">“Stylish, calm, and truly luxurious. Every section of the hotel feels carefully designed and memorable.”</p>
+              <div class="mt-6 text-luxury-gold text-xl">★★★★★</div>
+              <p class="mt-4 font-semibold">Emma Rodriguez</p>
+              <p class="text-luxury-stone">Madrid, Spain</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="flex justify-center gap-4 mt-8">
+        <button id="prevTestimonial" class="w-12 h-12 rounded-full border border-black/10 hover:bg-black hover:text-white transition">←</button>
+        <button id="nextTestimonial" class="w-12 h-12 rounded-full border border-black/10 hover:bg-black hover:text-white transition">→</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="py-24 bg-luxury-black text-white">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+    <div class="text-center max-w-3xl mx-auto reveal">
+      <p class="uppercase tracking-[0.3em] text-sm text-luxury-gold">Special Offers</p>
+      <h2 class="section-title text-4xl md:text-5xl mt-4">Exclusive Packages For Every Escape</h2>
+    </div>
+    <div class="grid md:grid-cols-3 gap-8 mt-14">
+      <div class="dark-panel p-8 lift reveal">
+        <h3 class="font-display text-2xl">Honeymoon Escape</h3>
+        <p class="mt-4 text-white/75 leading-7">Romantic suite setup, private dinner, spa access, and complimentary breakfast.</p>
+        <a href="contact.html" class="inline-flex mt-6 text-luxury-gold">Enquire Now →</a>
+      </div>
+      <div class="dark-panel p-8 lift reveal">
+        <h3 class="font-display text-2xl">Weekend Retreat</h3>
+        <p class="mt-4 text-white/75 leading-7">Two-night premium stay with dining credits and late checkout included.</p>
+        <a href="contact.html" class="inline-flex mt-6 text-luxury-gold">Enquire Now →</a>
+      </div>
+      <div class="dark-panel p-8 lift reveal">
+        <h3 class="font-display text-2xl">Family Getaway</h3>
+        <p class="mt-4 text-white/75 leading-7">Spacious accommodation, kids activities, breakfast package, and transport support.</p>
+        <a href="contact.html" class="inline-flex mt-6 text-luxury-gold">Enquire Now →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<footer class="bg-luxury-black text-white py-14">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 grid md:grid-cols-2 lg:grid-cols-4 gap-10">
+    <div>
+      <div class="font-display text-2xl tracking-[0.18em]">DEVLAB HOTELS</div>
+      <p class="mt-4 text-white/70 leading-7">A premium hotel demo website crafted to impress clients with a modern luxury brand feel.</p>
+    </div>
+    <div>
+      <h4 class="font-semibold text-luxury-gold">Quick Links</h4>
+      <div class="mt-4 space-y-3 text-white/70">
+        <a class="footer-link block" href="index.html">Home</a>
+        <a class="footer-link block" href="about.html">About</a>
+        <a class="footer-link block" href="rooms.html">Rooms</a>
+        <a class="footer-link block" href="gallery.html">Gallery</a>
+        <a class="footer-link block" href="dining.html">Dining</a>
+        <a class="footer-link block" href="contact.html">Contact</a>
+      </div>
+    </div>
+    <div>
+      <h4 class="font-semibold text-luxury-gold">Contact</h4>
+      <div class="mt-4 space-y-3 text-white/70">
+        <p>+44 79 1314 1316</p>
+        <p>reservations@devlabhotels.com</p>
+        <p>25 Ocean View Avenue</p>
+      </div>
+    </div>
+    <div>
+      <h4 class="font-semibold text-luxury-gold">Newsletter</h4>
+      <div class="mt-4 flex rounded-full overflow-hidden border border-white/10">
+        <input type="email" placeholder="Your email" class="w-full px-4 py-3 bg-white/10 text-white outline-none" />
+        <button class="px-5 bg-luxury-gold text-black font-medium">Join</button>
+      </div>
+    </div>
+  </div>
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 mt-10 pt-6 border-t border-white/10 text-white/50 text-sm">© 2026 Devlab Hotels. All rights reserved.</div>
+</footer>
+
+
+<div id="lightbox" class="lightbox">
+  <button id="lightboxClose" class="absolute top-6 right-6 text-white text-4xl leading-none">&times;</button>
+  <img id="lightboxImg" src="" alt="Expanded gallery image" />
+</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
